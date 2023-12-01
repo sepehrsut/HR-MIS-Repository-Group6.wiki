@@ -56,6 +56,12 @@
 کارها مناسب‌تر است. برای سازمان‌های کوچک سنجمان مناسب‌تر می‌باشد.
 </div>
 <h1> <div dir="rtl"> اسکرین شات‌های تختۀ کانبان </div> </h1>
-![Kanban 1402-09-01](https://github.com/sepehrsut/HR-MIS-Repository-Group6/assets/78607917/e0568111-925e-4df7-8319-454536faac22)
+<h2> <div dir="rtl"> تاریخ 1402/09/01 </div> </h2>
 
+![Kanban 1402-09-01](https://github.com/sepehrsut/HR-MIS-Repository-Group6/assets/78607917/0ac3a593-0b34-46ab-9653-082ac0070cf4)
+<h2> <div dir="rtl"> تاریخ 1402/09/06 </div> </h2>
 
+![Kanban 1402-09-06](https://github.com/sepehrsut/HR-MIS-Repository-Group6/assets/78607917/93500576-f24c-416c-b79e-9cbaee6322ab)
+<h2> <div dir="rtl"> تاریخ 1402/09/10 </div> </h2>
+
+![Kanban 1402-09-10](https://github.com/sepehrsut/HR-MIS-Repository-Group6/assets/78607917/aa3c91fc-c1e6-4d3c-a686-140714c0084f)
