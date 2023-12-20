@@ -35,3 +35,7 @@
 <h2> <div dir="rtl"> تاریخ 1402/09/25 </div> </h2>
 
 ![Kanban 1402-09-25](https://github.com/sepehrsut/HR-MIS-Repository-Group6/assets/78607917/96dcbfc9-e882-4ffe-befb-66c96d0497d4)
+<h2> <div dir="rtl"> تاریخ 1402/09/29 </div> </h2>
+
+![Kanban 1402-09-29](https://github.com/sepehrsut/HR-MIS-Repository-Group6/assets/78607917/c1204999-1fd0-494b-9661-e42ab0e5bd9f)
+
