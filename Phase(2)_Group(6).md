@@ -52,7 +52,7 @@
 
 [نمودار مورد کاربرد رد کارجو](https://github.com/sepehrsut/HR-MIS-Repository-Group6/files/13732262/use-case-rad-va-taiid.pdf)
 
-
+<h1> <div dir="rtl"> رسم نمودار کلاس مربوط به فرایندها</div> </h1>
 
 
 
