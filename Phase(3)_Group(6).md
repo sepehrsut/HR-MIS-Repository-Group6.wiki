@@ -9,4 +9,5 @@
 
 ![Kanban 1402-10-13](https://github.com/sepehrsut/HR-MIS-Repository-Group6/assets/78607917/b9c8821d-54e7-4a7d-8d0b-3721a7fa061f)
 <h2> <div dir="rtl"> تاریخ 1402/10/17 </div> </h2>
+
 ![Kanban 1402-10-17](https://github.com/sepehrsut/HR-MIS-Repository-Group6/assets/78607917/bf95c818-b947-467a-8faa-1c2868d3e182)
